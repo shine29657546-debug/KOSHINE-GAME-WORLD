@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090714">
+<title>MYANMAR GAME WORLD — KOSHINE</title>
+<style>
+:root{--bg:#090714;--panel:#151126;--panel2:#1d1734;--gold:#f6c85f;--purple:#a78bfa;--muted:#aaa4bd;--line:#302747;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#302052 0,transparent 35%),var(--bg);color:var(--white);font-family:system-ui,-apple-system,"Noto Sans Myanmar",sans-serif}
+button{font:inherit;cursor:pointer}.wrap{max-width:1100px;margin:auto;padding:18px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0 22px}
+.brand{font-weight:900;letter-spacing:.7px;font-size:18px}.brand span{color:var(--gold)}.actions{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--panel2);color:#fff;padding:10px 14px;border-radius:12px}.btn.gold{background:linear-gradient(135deg,#f7d77c,#d99b2b);color:#211606;border:0;font-weight:800}
+.hero{border:1px solid #4b3867;border-radius:24px;padding:28px;background:linear-gradient(120deg,#24183e,#151126 65%,#33234b);position:relative;overflow:hidden}
+.hero:after{content:"🎮";position:absolute;right:35px;top:15px;font-size:100px;opacity:.13;transform:rotate(-14deg)}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(28px,6vw,48px);line-height:1.15;margin:10px 0}.hero p{color:#d2cce0;max-width:620px;line-height:1.7}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.stat{background:#0c0919a8;border:1px solid #51416b;padding:10px 14px;border-radius:13px;font-size:13px}.stat b{color:var(--gold);display:block;font-size:18px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:28px 0 14px}.section-head h2{margin:0;font-size:22px}.muted{color:var(--muted);font-size:13px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:13px}
+.game{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:17px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}
+.game:hover{transform:translateY(-3px);border-color:#8062b4}.emoji{font-size:34px}.game h3{margin:8px 0 3px}.game p{margin:0;color:var(--muted);font-size:13px}.play{margin-top:15px;width:100%}
+.columns{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin-top:14px}.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}.box h3{margin:0 0 12px}.reward{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.reward:first-of-type{border-top:0}.pill{font-size:12px;color:var(--gold);background:#4b371b;padding:5px 9px;border-radius:30px}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:9px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;color:var(--gold)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 12px}
+.notice{margin-top:15px;padding:12px;border-radius:12px;background:#241d37;color:#cfc5e3;font-size:12px;line-height:1.6}
+.modal{display:none;position:fixed;inset:0;background:#05030bdc;align-items:center;justify-content:center;padding:18px;z-index:5}.modal.open{display:flex}.dialog{max-width:420px;width:100%;background:#171229;border:1px solid #594779;border-radius:20px;padding:22px}.dialog h2{margin-top:0}.dialog p{color:#c8c0d7;line-height:1.6}.dialog .btn{margin:5px 5px 0 0}
+@media(max-width:650px){.columns{grid-template-columns:1fr}.hero{padding:22px}.hero:after{right:8px;top:35px;font-size:70px}.brand{font-size:15px}.wrap{padding:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">🎮 MYANMAR GAME WORLD <span>· KOSHINE</span></div>
+  <div class="actions"><button class="btn" id="langBtn">English</button><button class="btn gold" id="loginBtn">Google Login</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow" data-my="ကစားပါ · သူငယ်ချင်းတွေနဲ့ ယှဉ်ပြိုင်ပါ" data-en="PLAY · CONNECT · COMPETE">ကစားပါ · သူငယ်ချင်းတွေနဲ့ ယှဉ်ပြိုင်ပါ</div>
+  <h1 data-my="ဂိမ်းကမ္ဘာထဲကို<br>ဝင်ရောက်လိုက်ပါ။" data-en="ENTER THE<br>GAME WORLD.">ဂိမ်းကမ္ဘာထဲကို<br>ဝင်ရောက်လိုက်ပါ။</h1>
+  <p data-my="Ludo၊ Racing၊ Quiz နဲ့ Battle ဂိမ်းတွေကို စမ်းကစားပြီး Coins စုဆောင်းပါ။ သူငယ်ချင်းတွေနဲ့ ပျော်ရွှင်စွာ ယှဉ်ပြိုင်နိုင်မယ့် KOSHINE Game World ပါ။" data-en="Explore Ludo, Racing, Quiz and Battle games. Collect coins, challenge your friends and enjoy the KOSHINE Game World.">Ludo၊ Racing၊ Quiz နဲ့ Battle ဂိမ်းတွေကို စမ်းကစားပြီး Coins စုဆောင်းပါ။ သူငယ်ချင်းတွေနဲ့ ပျော်ရွှင်စွာ ယှဉ်ပြိုင်နိုင်မယ့် KOSHINE Game World ပါ။</p>
+  <div class="stats">
+    <div class="stat"><b id="coins">1,000</b><span data-my="သရုပ်ပြ Coins" data-en="Demo coins">သရုပ်ပြ Coins</span></div>
+    <div class="stat"><b>4</b><span data-my="ဂိမ်းအမျိုးအစား" data-en="Game modes">ဂိမ်းအမျိုးအစား</span></div>
+    <div class="stat"><b>1,000 Ks</b><span data-my="ဖုန်းဘေလ်ဆု (အစီအစဉ်)" data-en="Phone bill prize (planned)">ဖုန်းဘေလ်ဆု (အစီအစဉ်)</span></div>
+  </div>
+</section>
+
+<div class="section-head"><div><h2 data-my="🕹️ ဂိမ်းများ" data-en="🕹️ Games">🕹️ ဂိမ်းများ</h2><div class="muted" data-my="သင်နှစ်သက်ရာကို ရွေးချယ်ကစားပါ" data-en="Choose a game to explore">သင်နှစ်သက်ရာကို ရွေးချယ်ကစားပါ</div></div><span class="pill">BETA</span></div>
+<section class="games">
+  <article class="game"><div><div class="emoji">🎲</div><h3>Ludo</h3><p data-my="သူငယ်ချင်းတွေနဲ့ အန်စာတုံးကစားပါ" data-en="A classic board game with friends">သူငယ်ချင်းတွေနဲ့ အန်စာတုံးကစားပါ</p></div><button class="btn gold play" data-game="Ludo">Play Now</button></article>
+  <article class="game"><div><div class="emoji">🏎️</div><h3>Racing</h3><p data-my="အမြန်နှုန်းပြိုင်ပွဲမှာ အနိုင်ယူပါ" data-en="Race to the finish line">အမြန်နှုန်းပြိုင်ပွဲမှာ အနိုင်ယူပါ</p></div><button class="btn gold play" data-game="Racing">Play Now</button></article>
+  <article class="game"><div><div class="emoji">🧠</div><h3>Quiz</h3><p data-my="ဗဟုသုတမေးခွန်းတွေ ဖြေဆိုပါ" data-en="Test your knowledge">ဗဟုသုတမေးခွန်းတွေ ဖြေဆိုပါ</p></div><button class="btn gold play" data-game="Quiz">Play Now</button></article>
+  <article class="game"><div><div class="emoji">⚔️</div><h3>Battle</h3><p data-my="စိန်ခေါ်မှုတွေကို ရင်ဆိုင်ပါ" data-en="Take on exciting challenges">စိန်ခေါ်မှုတွေကို ရင်ဆိုင်ပါ</p></div><button class="btn gold play" data-game="Battle">Play Now</button></article>
+</section>
+
+<section class="columns">
+  <div class="box"><h3 data-my="🏆 အဆင့်သတ်မှတ်ချက်" data-en="🏆 Leaderboard">🏆 အဆင့်သတ်မှတ်ချက်</h3>
+    <table><tr><td>🥇 Player One</td><td>2,450</td></tr><tr><td>🥈 Player Two</td><td>1,980</td></tr><tr><td>🥉 Player Three</td><td>1,720</td></tr><tr><td>4. You (Demo)</td><td id="myScore">1,000</td></tr></table>
+    <div class="muted" style="margin-top:8px" data-my="နမူနာအဆင့်စာရင်းသာ ဖြစ်သည်။" data-en="Sample leaderboard data only.">နမူနာအဆင့်စာရင်းသာ ဖြစ်သည်။</div>
+  </div>
+  <div class="box"><h3 data-my="🎁 ဆုလက်ဆောင်များ" data-en="🎁 Rewards">🎁 ဆုလက်ဆောင်များ</h3>
+    <div class="reward"><div><b data-my="နေ့စဉ်ဝင်ရောက်မှု" data-en="Daily login">နေ့စဉ်ဝင်ရောက်မှု</b><div class="muted">+50 Coins</div></div><button class="btn" id="dailyBtn">Claim</button></div>
+    <div class="reward"><div><b data-my="အပတ်စဉ်စိန်ခေါ်မှု" data-en="Weekly challenge">အပတ်စဉ်စိန်ခေါ်မှု</b><div class="muted">+200 Coins</div></div><span class="pill">Coming soon</span></div>
+    <div class="reward"><div><b data-my="ဖုန်းဘေလ်ဆု" data-en="Phone bill reward">ဖုန်းဘေလ်ဆု</b><div class="muted">1,000 Ks</div></div><span class="pill">Planned</span></div>
+  </div>
+</section>
+<div class="notice" data-my="သတိပြုရန် — ဤသည် ရှေ့ပြေး Website ဖြစ်ပြီး Coins၊ Login၊ Leaderboard နှင့် Rewards များသည် သရုပ်ပြအဆင့်သာ ဖြစ်သည်။ အမှန်တကယ် Online Multiplayer၊ Google Authentication၊ ကြော်ငြာစနစ်၊ ဆုငွေ/ဖုန်းဘေလ်ပေးချေမှုတို့အတွက် လုံခြုံသော Backend နှင့် သက်ဆိုင်ရာဝန်ဆောင်မှုများ ချိတ်ဆက်ရန် လိုအပ်သည်။" data-en="Notice — This is a frontend prototype. Coins, login, leaderboard and rewards are demonstrations only. Real online multiplayer, Google authentication, ads and phone-bill payouts require a secure backend and service integrations.">သတိပြုရန် — ဤသည် ရှေ့ပြေး Website ဖြစ်ပြီး Coins၊ Login၊ Leaderboard နှင့် Rewards များသည် သရုပ်ပြအဆင့်သာ ဖြစ်သည်။ အမှန်တကယ် Online Multiplayer၊ Google Authentication၊ ကြော်ငြာစနစ်၊ ဆုငွေ/ဖုန်းဘေလ်ပေးချေမှုတို့အတွက် လုံခြုံသော Backend နှင့် သက်ဆိုင်ရာဝန်ဆောင်မှုများ ချိတ်ဆက်ရန် လိုအပ်သည်။</div>
+</main>
+<footer>© 2026 KOSHINE · MYANMAR GAME WORLD</footer>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><h2 id="modalTitle">Game preview</h2><p id="modalText"></p><button class="btn gold" id="closeModal">OK</button></div></div>
+<script>
+(function(){
+ let coins=1000, lang='my', claimed=false;
+ const $=s=>document.querySelector(s);
+ const modal=$('#modal');
+ function show(title,msg){$('#modalTitle').textContent=title;$('#modalText').textContent=msg;modal.classList.add('open')}
+ function updateCoins(){ $('#coins').textContent=coins.toLocaleString();$('#myScore').textContent=coins.toLocaleString(); }
+ document.querySelectorAll('[data-game]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.game,'ဒီဂိမ်း၏ ရှေ့ပြေးစာမျက်နှာကို ပြင်ဆင်နေဆဲဖြစ်သည်။ Online ကစားနိုင်ရန် Game Server နှင့် ချိတ်ဆက်ရန် လိုအပ်ပါသည်.')));
+ $('#loginBtn').addEventListener('click',()=>show('Google Login','Google Login ကို အမှန်တကယ်အသုံးပြုရန် OAuth client နှင့် backend authentication ကို configure လုပ်ရန် လိုအပ်ပါသည်။'));
+ $('#dailyBtn').addEventListener('click',()=>{if(claimed){show('Already claimed','ဒီနေ့အတွက် Daily Reward ကို ရယူပြီးပါပြီ။');return;}claimed=true;coins+=50;updateCoins();$('#dailyBtn').textContent='Claimed';show('Reward claimed','သရုပ်ပြ Coins 50 ရရှိပါပြီ။');});
+ $('#closeModal').addEventListener('click',()=>modal.classList.remove('open'));
+ modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+ $('#langBtn').addEventListener('click',()=>{lang=lang==='my'?'en':'my';document.documentElement.lang=lang;document.querySelectorAll('[data-my]').forEach(el=>el.innerHTML=el.dataset[lang]);$('#langBtn').textContent=lang==='my'?'English':'မြန်မာ';});
+})();
+</script>
+</body>
+</html>
